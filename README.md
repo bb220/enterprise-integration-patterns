@@ -1,3 +1,5 @@
-# Message Router
+# Enterprise Integration Patterns Demos
 
-Simple Python message router demo inspired by Enterprise Integration Patterns.
+Python study examples inspired by *Enterprise Integration Patterns*.
+
+Current example: `message-router/`
